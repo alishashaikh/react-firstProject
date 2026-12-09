@@ -39,7 +39,7 @@ function About() {
                     <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-4 sm:gap-5 mt-7 sm:mt-8">
 
                         <div className="flex items-center gap-3">
-                            <span className="text-2xl">🥗</span>
+                            
                             <div>
                                 <h3 className="font-bold text-gray-900">
                                     Fresh Food
@@ -51,7 +51,7 @@ function About() {
                         </div>
 
                         <div className="flex items-center gap-3">
-                            <span className="text-2xl">🚀</span>
+                           
                             <div>
                                 <h3 className="font-bold text-gray-900">
                                     Fast Delivery
@@ -63,7 +63,7 @@ function About() {
                         </div>
 
                         <div className="flex items-center gap-3">
-                            <span className="text-2xl">⭐</span>
+                            
                             <div>
                                 <h3 className="font-bold text-gray-900">
                                     Best Quality
@@ -75,7 +75,7 @@ function About() {
                         </div>
 
                         <div className="flex items-center gap-3">
-                            <span className="text-2xl">❤️</span>
+                           
                             <div>
                                 <h3 className="font-bold text-gray-900">
                                     Made With Love
