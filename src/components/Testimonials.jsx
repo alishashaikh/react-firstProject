@@ -2,14 +2,14 @@ import React from 'react'
 
 function Testimonials() {
     return (
-        <section className="px-8 md:px-16 py-20 bg-white">
+        <section id="testimonials" className="px-4 sm:px-6 md:px-10 lg:px-16 py-12 sm:py-16 lg:py-20 bg-white">
 
-            <div className="text-center mb-12">
+            <div className="text-center mb-8 sm:mb-12">
                 <span className="text-orange-500 font-semibold uppercase tracking-widest text-sm">
                     Customer Reviews
                 </span>
 
-                <h2 className="text-4xl font-bold text-gray-900 mt-3">
+                <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mt-3">
                     What Our <span className="text-orange-500">Customers Say</span>
                 </h2>
 
@@ -18,11 +18,11 @@ function Testimonials() {
                 </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 lg:gap-8">
 
                 {/* Review 1 */}
-                <div className="bg-orange-50 p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
-                    <div className="text-yellow-500 text-xl mb-4">
+                <div className="bg-orange-50 p-5 sm:p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+                    <div className="text-yellow-500 text-lg sm:text-xl mb-4">
                         ★★★★★
                     </div>
 
@@ -35,7 +35,7 @@ function Testimonials() {
                         <img
                             src="https://i.pravatar.cc/100?img=47"
                             alt="Customer"
-                            className="w-14 h-14 rounded-full object-cover"
+                            className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover"
                         />
 
                         <div>
@@ -46,8 +46,8 @@ function Testimonials() {
                 </div>
 
                 {/* Review 2 */}
-                <div className="bg-orange-50 p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
-                    <div className="text-yellow-500 text-xl mb-4">
+                <div className="bg-orange-50 p-5 sm:p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+                    <div className="text-yellow-500 text-lg sm:text-xl mb-4">
                         ★★★★★
                     </div>
 
@@ -60,7 +60,7 @@ function Testimonials() {
                         <img
                             src="https://i.pravatar.cc/100?img=12"
                             alt="Customer"
-                            className="w-14 h-14 rounded-full object-cover"
+                            className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover"
                         />
 
                         <div>
@@ -71,8 +71,8 @@ function Testimonials() {
                 </div>
 
                 {/* Review 3 */}
-                <div className="bg-orange-50 p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
-                    <div className="text-yellow-500 text-xl mb-4">
+                <div className="bg-orange-50 p-5 sm:p-8 rounded-2xl shadow-sm hover:shadow-lg transition">
+                    <div className="text-yellow-500 text-lg sm:text-xl mb-4">
                         ★★★★★
                     </div>
 
@@ -85,7 +85,7 @@ function Testimonials() {
                         <img
                             src="https://i.pravatar.cc/100?img=44"
                             alt="Customer"
-                            className="w-14 h-14 rounded-full object-cover"
+                            className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover"
                         />
 
                         <div>
